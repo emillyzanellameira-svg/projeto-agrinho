@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Agrinho 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f1f5f9;
+            color: #334155;
+            display: flex;
+        }
+        .sidebar {
+            width: 280px;
+            background-color: #0f172a;
+            color: white;
+            height: 100vh;
+            position: fixed;
+            padding: 30px;
+        }
+        .sidebar h2 {
+            font-size: 20px;
+            color: #22c55e;
+            margin-bottom: 40px;
+        }
+        .sidebar ul {
+            list-style: none;
+        }
+        .sidebar ul li {
+            margin-bottom: 20px;
+        }
+        .sidebar ul li a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+        .sidebar ul li a:hover {
+            color: #ffffff;
+        }
+        .conteudo-principal {
+            margin-left: 280px;
+            padding: 50px;
+            width: 100%;
+        }
+        .cartao-info {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+        .cartao-info h3 {
+            color: #0f172a;
+            font-size: 24px;
+            margin-bottom: 15px;
+            border-left: 5px solid #22c55e;
+            padding-left: 10px;
+        }
+        .cartao-info p {
+            font-size: 16px;
+            line-height: 1.7;
+            color: #475569;
+            margin-bottom: 15px;
+        }
+        .destaque-verde {
+            background-color: #dcfce7;
+            color: #14532d;
+            padding: 20px;
+            border-radius: 8px;
+            font-weight: 500;
+        }
+        @media (max-width: 768px) {
+            body { flex-direction: column; }
+            .sidebar { width: 100%; height: auto; position: relative; padding: 20px; }
+            .sidebar h2 { margin-bottom: 15px; }
+            .sidebar ul { display: flex; gap: 15px; }
+            .sidebar ul li { margin-bottom: 0; }
+            .conteudo-principal { margin-left: 0; padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <aside class="sidebar">
+        <h2>Agrinho 2026</h2>
+        <ul>
+            <li><a href="#visao">Visão Geral</a></li>
+            <li><a href="#tecnologia">Tecnologias</a></li>
+            <li><a href="#ecossistema">Ecossistema</a></li>
+        </ul>
+    </aside>
+
+    <main class="conteudo-principal">
+
+        <section id="visao" class="cartao-info">
+            <h3>Visão Geral do Tema</h3>
+            <p>O conceito de "Agro Forte, Futuro Sustentável" estabelece que a segurança econômica e a capacidade de produção do campo dependem diretamente da saúde ecológica do ambiente ao redor.</p>
+            <p>O agronegócio moderno utiliza a ciência para criar ecossistemas altamente produtivos que respeitam os ciclos naturais, gerando valor tanto para o produtor quanto para os consumidores urbanos.</p>
+        </section>
+
+        <section id="tecnologia" class="cartao-info">
+            <h3>Tecnologias Aplicadas</h3>
+            <p>A sustentabilidade no campo atual é movida por dados técnicos de alta precisão:</p>
+            <p>• Sensores de solo que determinam a necessidade real de água por metro quadrado.<br>
+               • Drones com mapeamento térmico para detectar focos iniciais de pragas antes que se espalhem.<br>
+               • Maquinários automatizados que reduzem a compactação prejudicial da terra produtiva.</p>
+            <div class="destaque-verde">
+                A tecnologia não substitui o cuidado humano com a terra; ela potencializa a eficiência ambiental.
+            </div>
+        </section>
+
+        <section id="ecossistema" class="cartao-info">
+            <h3>Equilíbrio do Ecossistema</h3>
+            <p>Preservar as matas ciliares e as áreas de proteção permanente dentro das propriedades garante que os inimigos naturais das pragas agrícolas continuem agindo como protetores biológicos das plantas.</p>
+            <p>Isso resulta em lavouras mais fortes, alimentos mais limpos e menor custo financeiro com insumos artificiais, fechando o ciclo sustentável perfeito.</p>
+        </section>
+
+    </main>
+
+</body>
+</html>
